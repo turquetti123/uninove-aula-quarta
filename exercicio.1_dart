@@ -1,0 +1,11 @@
+import 'dart:io';
+void main(){
+    // print ('fim do programa');
+     if (idade < 16);
+     {
+          print ('fim do programa');
+        return;
+
+     }
+     print ('pode votar');
+}

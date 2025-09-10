@@ -1,5 +1,5 @@
 void main() {
-  double valorCompra = 150.0;
+  int valorCompra = 150;
 
   if (valorCompra > 100) {
     double valorFinal = valorCompra * 0.9;

@@ -4,7 +4,7 @@ void main() {
 
   double imc = peso / (altura * altura);
 
-  print("Seu IMC é: ${imc.toStringAsFixed(2)}");
+  print("Seu IMC é: ${imc}");
 
   if (imc < 18.5) {
     print("Classificação: Abaixo do peso");
